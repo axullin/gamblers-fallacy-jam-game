@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="1_r6d6q"]
 [ext_resource type="Script" uid="uid://d0em0ripthije" path="res://scripts/buttons/exit_settings_button.gd" id="2_6wm04"]
 
-[node name="settings" type="Control" unique_id=350088424]
+[node name="Settings" type="Control" unique_id=350088424]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,7 +11,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="exit_settings" parent="." unique_id=349767793 instance=ExtResource("1_r6d6q")]
+[node name="ExitSettings" parent="." unique_id=349767793 instance=ExtResource("1_r6d6q")]
 layout_mode = 0
 offset_left = 714.0
 offset_top = 6.0

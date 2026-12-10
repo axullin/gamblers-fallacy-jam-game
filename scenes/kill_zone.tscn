@@ -4,14 +4,14 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5csqv"]
 
-[node name="Kill zone" type="Area2D" unique_id=581719490]
+[node name="KillZone" type="Area2D" unique_id=581719490]
 script = ExtResource("1_kebdr")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1640623338]
 shape = SubResource("RectangleShape2D_5csqv")
 
-[node name="time dead" type="Timer" parent="." unique_id=1208902854]
+[node name="TimeDead" type="Timer" parent="." unique_id=1208902854]
 process_callback = 0
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
-[connection signal="timeout" from="time dead" to="." method="_on_time_dead_timeout"]
+[connection signal="timeout" from="TimeDead" to="." method="_on_time_dead_timeout"]

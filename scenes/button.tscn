@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cllv7ayukgu1f" path="res://scripts/buttons/button.gd" id="1_mi6dp"]
 
-[node name="button" type="PanelContainer" unique_id=349767793]
+[node name="Button" type="PanelContainer" unique_id=349767793]
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_mi6dp")
