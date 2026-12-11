@@ -15,7 +15,8 @@ var dash_cooldown = false
 #vary od funkcji dash
 
 var SPEED = 300.0 #po zmianie prędkości zmień linijki nr. 47,50,53 
-const JUMP_VELOCITY = -400.0
+const JUMP_VELOCITY = -400
+
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -56,23 +57,36 @@ func _physics_process(delta: float) -> void:
 	if not dash_time.is_stopped(): # prędkość dashu
 		SPEED = 900 # daj razy trzy 
 
+
 	# Wyswietlenie prendkosci
 	speed_label.text = "Speed X: " + str(roundi(velocity.x))
 
 	# animacja chodzenia
-
-	if not velocity.x == 0:
+	if is_on_floor() and not velocity.x == 0:
 		animated_sprite.play("walk") 
-	else:
+	if velocity.x == 0 and velocity.y == 0:
 		animated_sprite.play("idle")
-		
+
+	# animacja skakania
+	if Input.is_action_pressed("ui_accept"):
+		animated_sprite.play("jump")
+		print("jump")
+
+	# animacja spadania
+	if not is_on_floor() and not Input.is_action_pressed("ui_accept") and velocity.y > 0:
+		animated_sprite.play("fall")
+		print("fall")
+
+	# animacja dashu
+	elif  Input.is_action_pressed("dash") and not dash_cooldown:
+		animated_sprite.play("dash animation")
+		print("dash animation")
+
+	# kierunek animacji
 	if Input.is_action_pressed("ui_right"):
 		$AnimatedSprite2D.flip_h = true
 	elif Input.is_action_pressed("ui_left"):
 		$AnimatedSprite2D.flip_h = false
-	
-
-
 
 func _on_dash_time_timeout() -> void: # koniec dashu
 	gravity_enabled = true

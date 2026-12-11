@@ -2,19 +2,48 @@
 
 [ext_resource type="Script" uid="uid://bnbrninntkg7y" path="res://scripts/player.gd" id="1_3vyb7"]
 [ext_resource type="Texture2D" uid="uid://c3dhgjvmih5jr" path="res://graphics/stand.png" id="2_dqkch"]
+[ext_resource type="Texture2D" uid="uid://djxxh8s0cys0y" path="res://graphics/dash.png" id="2_smehm"]
 [ext_resource type="Texture2D" uid="uid://pfw3jphd2rwh" path="res://graphics/step1.png" id="3_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://cblbw3t6jyl14" path="res://graphics/jump2.png" id="3_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://cquw31r2mhfh6" path="res://graphics/jump1.png" id="4_fjrip"]
+[ext_resource type="Texture2D" uid="uid://ctm4g32joubmn" path="res://graphics/jump3.png" id="4_smehm"]
 [ext_resource type="Texture2D" uid="uid://do51t7rtn1xxj" path="res://graphics/step2.png" id="4_tuyoq"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_nckey"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lj8jo"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_smehm")
+}],
+"loop": 1,
+"name": &"dash animation",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_smehm")
+}],
+"loop": 1,
+"name": &"fall",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_dqkch")
 }],
 "loop": 1,
 "name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_fjrip")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tuyoq")
+}],
+"loop": 0,
+"name": &"jump",
 "speed": 5.0
 }, {
 "frames": [{
@@ -32,15 +61,17 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nce5y"]
+
 [node name="Player" type="CharacterBody2D" unique_id=1687729706 groups=["pleyer"]]
 script = ExtResource("1_3vyb7")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968735327]
-shape = SubResource("RectangleShape2D_nckey")
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1331760684]
 sprite_frames = SubResource("SpriteFrames_lj8jo")
-animation = &"walk"
+animation = &"dash animation"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968735327]
+shape = SubResource("RectangleShape2D_nce5y")
 
 [node name="DashTime" type="Timer" parent="." unique_id=963215236]
 wait_time = 0.25
