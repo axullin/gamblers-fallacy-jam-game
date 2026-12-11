@@ -34,4 +34,4 @@ offset_right = -216.0
 offset_bottom = -120.0
 
 [node name="KillZone" parent="." unique_id=581719490 instance=ExtResource("3_lnu2h")]
-position = Vector2(106, 58)
+position = Vector2(145, 67)

@@ -1,11 +1,36 @@
 [gd_scene format=3 uid="uid://btfbdjeb02p37"]
 
 [ext_resource type="Script" uid="uid://bnbrninntkg7y" path="res://scripts/player.gd" id="1_3vyb7"]
-[ext_resource type="Texture2D" uid="uid://rtkhsqjsvq5r" path="res://icon.svg" id="2_g2els"]
+[ext_resource type="Texture2D" uid="uid://c3dhgjvmih5jr" path="res://graphics/stand.png" id="2_dqkch"]
+[ext_resource type="Texture2D" uid="uid://pfw3jphd2rwh" path="res://graphics/step1.png" id="3_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://do51t7rtn1xxj" path="res://graphics/step2.png" id="4_tuyoq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nckey"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lj8jo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dqkch")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dqkch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qlg0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tuyoq")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
 
 [node name="Player" type="CharacterBody2D" unique_id=1687729706 groups=["pleyer"]]
 script = ExtResource("1_3vyb7")
@@ -15,16 +40,13 @@ shape = SubResource("RectangleShape2D_nckey")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1331760684]
 sprite_frames = SubResource("SpriteFrames_lj8jo")
+animation = &"walk"
 
 [node name="DashTime" type="Timer" parent="." unique_id=963215236]
 wait_time = 0.25
 
 [node name="DashCooldownTime" type="Timer" parent="." unique_id=691122507]
 wait_time = 5.0
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1415462520]
-scale = Vector2(0.17382811, 0.17382811)
-texture = ExtResource("2_g2els")
 
 [connection signal="timeout" from="DashTime" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="DashCooldownTime" to="." method="_on_dash_cooldown_time_timeout"]
