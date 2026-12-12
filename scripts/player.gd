@@ -68,9 +68,8 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 		print("mega jump")
 		JUMP_VELOCITY =-250
-		if is_on_floor() and velocity.y == 0:
-			$DashCooldownTime.start()
-			dash_cooldown = true
+		$DashCooldownTime.start()
+		dash_cooldown = true
 		mega_jump = false
 
 	# Wyswietlenie prendkosci
@@ -115,8 +114,6 @@ func _on_dash_time_timeout() -> void: # koniec dashu
 	dash_cooldown = true
 	$"DashCooldownTime".start()
 	$"DashTime".stop()
-
-
 
 func _on_dash_cooldown_time_timeout() -> void: # cooldown dashu
 	if dash_cooldown:
