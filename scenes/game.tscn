@@ -1,33 +1,68 @@
 [gd_scene format=3 uid="uid://c1ao5jkem1ywq"]
 
+[ext_resource type="Texture2D" uid="uid://hp7iyy20sinw" path="res://graphics/tile_map1.png" id="1_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://btfbdjeb02p37" path="res://scenes/player.tscn" id="1_uwrxv"]
-[ext_resource type="Texture2D" uid="uid://rtkhsqjsvq5r" path="res://icon.svg" id="1_yqjtg"]
-[ext_resource type="PackedScene" uid="uid://c4j71ix2oymsf" path="res://scenes/kill_zone.tscn" id="3_lnu2h"]
+[ext_resource type="Texture2D" uid="uid://c7h5f8qfvmcur" path="res://graphics/tile_map2.png" id="2_gee14"]
+[ext_resource type="Texture2D" uid="uid://cgnynlnknrpx7" path="res://graphics/tile_map3.png" id="3_0tnpc"]
+[ext_resource type="Texture2D" uid="uid://crp2lc7dahx0k" path="res://graphics/tile_map4.png" id="4_vtaks"]
+[ext_resource type="Texture2D" uid="uid://byrpk7exafqqb" path="res://graphics/tile_map5.png" id="5_kvpfn"]
+[ext_resource type="Texture2D" uid="uid://0rt4gwbhjy6q" path="res://graphics/tile_map6.png" id="6_dinhu"]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_lj8jo"]
-distance = -103.0
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kvuet"]
+texture = ExtResource("1_u5sy4")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_lnu2h"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_trtic"]
+texture = ExtResource("2_gee14")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ir15t"]
+texture = ExtResource("3_0tnpc")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ca42v"]
+texture = ExtResource("4_vtaks")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rysoc"]
+texture = ExtResource("5_kvpfn")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ssvqc"]
+texture = ExtResource("6_dinhu")
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+
+[sub_resource type="TileSet" id="TileSet_q1ov0"]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_kvuet")
+sources/1 = SubResource("TileSetAtlasSource_trtic")
+sources/2 = SubResource("TileSetAtlasSource_ir15t")
+sources/3 = SubResource("TileSetAtlasSource_ca42v")
+sources/4 = SubResource("TileSetAtlasSource_rysoc")
+sources/5 = SubResource("TileSetAtlasSource_ssvqc")
 
 [node name="Game" type="Node2D" unique_id=1712871571]
 
-[node name="StartingFloor" type="StaticBody2D" parent="." unique_id=776865724]
-
-[node name="Floor" type="CollisionShape2D" parent="StartingFloor" unique_id=1014409632]
-position = Vector2(-3, -25)
-shape = SubResource("WorldBoundaryShape2D_lj8jo")
-
-[node name="Sprite2D" type="Sprite2D" parent="StartingFloor" unique_id=548040590]
-position = Vector2(-1, 145)
-scale = Vector2(17.7, 0.98)
-texture = ExtResource("1_yqjtg")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StartingFloor" unique_id=548565395]
-position = Vector2(57, 25)
-shape = SubResource("RectangleShape2D_lnu2h")
+[node name="TileMap" type="TileMap" parent="." unique_id=1300676583]
+tile_set = SubResource("TileSet_q1ov0")
+format = 2
+layer_0/tile_data = PackedInt32Array(131071, 0, 0, 65536, 0, 0)
 
 [node name="Player" parent="." unique_id=1687729706 instance=ExtResource("1_uwrxv")]
-position = Vector2(-9, 66)
+position = Vector2(2, 0)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=2027362723]
 position = Vector2(1, 2)
@@ -38,6 +73,3 @@ offset_left = -256.0
 offset_top = -143.0
 offset_right = -216.0
 offset_bottom = -120.0
-
-[node name="KillZone" parent="." unique_id=581719490 instance=ExtResource("3_lnu2h")]
-position = Vector2(145, 67)
