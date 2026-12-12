@@ -1,1 +1,1 @@
-# A very badly coded game for the MFG Gambler's game jam
+# A game for the MFG Gambler's game jam
