@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://btfbdjeb02p37"]
 
 [ext_resource type="Script" uid="uid://bnbrninntkg7y" path="res://scripts/player.gd" id="1_3vyb7"]
-[ext_resource type="Texture2D" uid="uid://c3dhgjvmih5jr" path="res://graphics/stand.png" id="2_dqkch"]
-[ext_resource type="Texture2D" uid="uid://djxxh8s0cys0y" path="res://graphics/dash.png" id="2_smehm"]
-[ext_resource type="Texture2D" uid="uid://pfw3jphd2rwh" path="res://graphics/step1.png" id="3_qlg0r"]
-[ext_resource type="Texture2D" uid="uid://cblbw3t6jyl14" path="res://graphics/jump2.png" id="3_tuyoq"]
-[ext_resource type="Texture2D" uid="uid://cquw31r2mhfh6" path="res://graphics/jump1.png" id="4_fjrip"]
-[ext_resource type="Texture2D" uid="uid://ctm4g32joubmn" path="res://graphics/jump3.png" id="4_smehm"]
-[ext_resource type="Texture2D" uid="uid://do51t7rtn1xxj" path="res://graphics/step2.png" id="4_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://c3dhgjvmih5jr" path="res://graphics/animation/stand.png" id="2_dqkch"]
+[ext_resource type="Texture2D" uid="uid://djxxh8s0cys0y" path="res://graphics/animation/dash.png" id="2_smehm"]
+[ext_resource type="Texture2D" uid="uid://pfw3jphd2rwh" path="res://graphics/animation/step1.png" id="3_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://cblbw3t6jyl14" path="res://graphics/animation/jump2.png" id="3_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://cquw31r2mhfh6" path="res://graphics/animation/jump1.png" id="4_fjrip"]
+[ext_resource type="Texture2D" uid="uid://ctm4g32joubmn" path="res://graphics/animation/jump3.png" id="4_smehm"]
+[ext_resource type="Texture2D" uid="uid://do51t7rtn1xxj" path="res://graphics/animation/step2.png" id="4_tuyoq"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lj8jo"]
 animations = [{

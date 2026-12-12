@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3dhgjvmih5jr"
-path="res://.godot/imported/stand.png-f71a8454e1491d9a7d3012bcf92240fc.ctex"
+uid="uid://cquw31r2mhfh6"
+path="res://.godot/imported/jump1.png-89e73c79ec94460574ffdec5ce090867.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/stand.png"
-dest_files=["res://.godot/imported/stand.png-f71a8454e1491d9a7d3012bcf92240fc.ctex"]
+source_file="res://graphics/animation/jump1.png"
+dest_files=["res://.godot/imported/jump1.png-89e73c79ec94460574ffdec5ce090867.ctex"]
 
 [params]
 

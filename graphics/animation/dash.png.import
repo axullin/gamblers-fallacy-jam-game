@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctm4g32joubmn"
-path="res://.godot/imported/jump3.png-e47d80e3da485d527544c3a70e852274.ctex"
+uid="uid://djxxh8s0cys0y"
+path="res://.godot/imported/dash.png-7a7cc60ca705c7533b771fb7411d4c92.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/jump3.png"
-dest_files=["res://.godot/imported/jump3.png-e47d80e3da485d527544c3a70e852274.ctex"]
+source_file="res://graphics/animation/dash.png"
+dest_files=["res://.godot/imported/dash.png-7a7cc60ca705c7533b771fb7411d4c92.ctex"]
 
 [params]
 

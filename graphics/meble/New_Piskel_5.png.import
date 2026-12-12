@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7h5f8qfvmcur"
-path="res://.godot/imported/tile_map2.png-7882228c020a2e020fb1db99ac4a8892.ctex"
+uid="uid://dr8duh3p7yq8h"
+path="res://.godot/imported/New_Piskel_5.png-4bbcb37bdf22cf622a754515aa84428b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/tile_map2.png"
-dest_files=["res://.godot/imported/tile_map2.png-7882228c020a2e020fb1db99ac4a8892.ctex"]
+source_file="res://graphics/meble/New_Piskel_5.png"
+dest_files=["res://.godot/imported/New_Piskel_5.png-4bbcb37bdf22cf622a754515aa84428b.ctex"]
 
 [params]
 

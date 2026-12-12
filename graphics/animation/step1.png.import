@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://do51t7rtn1xxj"
-path="res://.godot/imported/step2.png-f4d5da5fca08bb7ad087d184b4252429.ctex"
+uid="uid://pfw3jphd2rwh"
+path="res://.godot/imported/step1.png-63e1735691d384b243098997ee4d56e2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/step2.png"
-dest_files=["res://.godot/imported/step2.png-f4d5da5fca08bb7ad087d184b4252429.ctex"]
+source_file="res://graphics/animation/step1.png"
+dest_files=["res://.godot/imported/step1.png-63e1735691d384b243098997ee4d56e2.ctex"]
 
 [params]
 

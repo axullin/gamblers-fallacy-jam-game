@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cblbw3t6jyl14"
-path="res://.godot/imported/jump2.png-202d29bce921597fd1c8a288a6862de1.ctex"
+uid="uid://b6oso583ic0s3"
+path="res://.godot/imported/New_Piskel_3.png-87aa7ec6a7a5cf3028c9cd011ad2905c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/jump2.png"
-dest_files=["res://.godot/imported/jump2.png-202d29bce921597fd1c8a288a6862de1.ctex"]
+source_file="res://graphics/meble/New_Piskel_3.png"
+dest_files=["res://.godot/imported/New_Piskel_3.png-87aa7ec6a7a5cf3028c9cd011ad2905c.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://crp2lc7dahx0k"
-path="res://.godot/imported/tile_map4.png-c8aec2c826da0b72bc6256504da676ef.ctex"
+uid="uid://cblbw3t6jyl14"
+path="res://.godot/imported/jump2.png-dd908e061be41a13d6281dd7dd2dc501.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/tile_map4.png"
-dest_files=["res://.godot/imported/tile_map4.png-c8aec2c826da0b72bc6256504da676ef.ctex"]
+source_file="res://graphics/animation/jump2.png"
+dest_files=["res://.godot/imported/jump2.png-dd908e061be41a13d6281dd7dd2dc501.ctex"]
 
 [params]
 

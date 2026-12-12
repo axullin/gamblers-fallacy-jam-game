@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djxxh8s0cys0y"
-path="res://.godot/imported/dash.png-ae368e74a53163455aadecb7c8a485d7.ctex"
+uid="uid://byrpk7exafqqb"
+path="res://.godot/imported/tile_map5.png-9f533e499085f294b649127759f7119c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/dash.png"
-dest_files=["res://.godot/imported/dash.png-ae368e74a53163455aadecb7c8a485d7.ctex"]
+source_file="res://graphics/meble/tile_map5.png"
+dest_files=["res://.godot/imported/tile_map5.png-9f533e499085f294b649127759f7119c.ctex"]
 
 [params]
 
