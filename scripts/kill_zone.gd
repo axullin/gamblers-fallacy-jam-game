@@ -6,5 +6,5 @@ func _on_body_entered(body):
 	print("dead")
 
 func _on_time_dead_timeout() -> void:
-	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+	get_tree().change_scene_to_file("res://scenes/game_over.tscn")
 	print("reset")

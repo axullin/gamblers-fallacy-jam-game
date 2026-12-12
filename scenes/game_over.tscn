@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b1f84jfrypxm8"]
+
+[ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="1_wqhvx"]
+[ext_resource type="Script" uid="uid://v4w5j3i6muwk" path="res://scripts/buttons/exit_game_over.gd" id="2_tbwuq"]
+[ext_resource type="Script" uid="uid://ql6ohj0x801g" path="res://scripts/buttons/play_again.gd" id="3_tbwuq"]
+
+[node name="GameOver" type="Control" unique_id=310139207]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ExitGameOver" parent="." unique_id=349767793 instance=ExtResource("1_wqhvx")]
+layout_mode = 0
+offset_left = 279.0
+offset_top = 268.0
+offset_right = 319.0
+offset_bottom = 308.0
+script = ExtResource("2_tbwuq")
+
+[node name="PlayAgain" parent="." unique_id=1445876362 instance=ExtResource("1_wqhvx")]
+layout_mode = 0
+offset_left = 504.0
+offset_top = 329.0
+offset_right = 544.0
+offset_bottom = 369.0
+script = ExtResource("3_tbwuq")

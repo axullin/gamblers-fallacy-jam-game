@@ -4,7 +4,8 @@ extends CharacterBody2D
 @onready var dash_time: Timer = $"DashTime"
 @onready var dash_cooldown_time: Timer = $"DashCooldownTime"
 # prędkość gracza na ekranie
-@onready var speed_label = $SpeedLabel
+@onready var speed_label: Label = $Camera2D/SpeedLabel
+
 # animacja
 @onready var animated_sprite = $AnimatedSprite2D
 
