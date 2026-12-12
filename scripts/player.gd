@@ -10,12 +10,14 @@ extends CharacterBody2D
 
 
 var gravity_enabled = true
-var dash := false
+var dash = false
 var dash_cooldown = false
 #vary od funkcji dash
 
+var mega_jump = false
+
 var SPEED = 200.0 #po zmianie prędkości zmień linijki nr. 47,50,53 
-const JUMP_VELOCITY = -250
+var JUMP_VELOCITY = -250
 
 
 func _physics_process(delta: float) -> void:
@@ -57,6 +59,19 @@ func _physics_process(delta: float) -> void:
 	if not dash_time.is_stopped(): # prędkość dashu
 		SPEED = 800 # daj razy trzy 
 
+	# mega jump
+	if Input.is_action_just_pressed("mega jump") and not dash_cooldown and is_on_floor():
+		mega_jump = true
+
+	if mega_jump: 
+		JUMP_VELOCITY = -400
+		velocity.y = JUMP_VELOCITY
+		print("mega jump")
+		JUMP_VELOCITY =-250
+		if is_on_floor() and velocity.y == 0:
+			$DashCooldownTime.start()
+			dash_cooldown = true
+		mega_jump = false
 
 	# Wyswietlenie prendkosci
 	speed_label.text = "Speed X: " + str(roundi(velocity.x))
@@ -82,6 +97,10 @@ func _physics_process(delta: float) -> void:
 		animated_sprite.play("dash animation")
 		print("dash animation")
 
+	# animacja mega jump
+	if Input.is_action_pressed("mega jump"):
+		animated_sprite.play("mega jump")
+
 	# kierunek animacji
 	if Input.is_action_pressed("ui_right"):
 		$AnimatedSprite2D.flip_h = true
@@ -96,6 +115,8 @@ func _on_dash_time_timeout() -> void: # koniec dashu
 	dash_cooldown = true
 	$"DashCooldownTime".start()
 	$"DashTime".stop()
+
+
 
 func _on_dash_cooldown_time_timeout() -> void: # cooldown dashu
 	if dash_cooldown:
