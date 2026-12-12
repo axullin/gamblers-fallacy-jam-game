@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c5lv45yahduj2"]
+
+[ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="1_ekxnf"]
+[ext_resource type="Script" uid="uid://bdckl4okiwxm1" path="res://scripts/buttons/play_button.gd" id="2_bqqt6"]
+[ext_resource type="Script" uid="uid://dqu03jw7f378" path="res://scripts/buttons/settings_button.gd" id="3_bqqt6"]
+[ext_resource type="Script" uid="uid://bypa6s7bsfneh" path="res://scripts/buttons/leave_game_button.gd" id="4_wu84c"]
+
+[node name="MainMenu" type="Control" unique_id=1297258069]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="gay" parent="." unique_id=349767793 instance=ExtResource("1_ekxnf")]
+layout_mode = 0
+offset_left = 317.0
+offset_top = 29.0
+offset_right = 874.0
+offset_bottom = 207.0
+script = ExtResource("2_bqqt6")
+
+[node name="Settings" parent="." unique_id=1438411624 instance=ExtResource("1_ekxnf")]
+layout_mode = 0
+offset_left = 350.0
+offset_top = 235.0
+offset_right = 849.0
+offset_bottom = 292.0
+script = ExtResource("3_bqqt6")
+
+[node name="LeaveGame" parent="." unique_id=1296164509 instance=ExtResource("1_ekxnf")]
+layout_mode = 0
+offset_left = 343.0
+offset_top = 319.0
+offset_right = 793.0
+offset_bottom = 359.0
+script = ExtResource("4_wu84c")
