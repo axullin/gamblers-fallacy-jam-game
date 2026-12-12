@@ -58,7 +58,7 @@ animations = [{
 "speed": 4.0
 }, {
 "frames": [{
-"duration": 1.0,
+"duration": 5.0,
 "texture": ExtResource("2_dqkch")
 }, {
 "duration": 1.0,
@@ -79,7 +79,7 @@ script = ExtResource("1_3vyb7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1331760684]
 sprite_frames = SubResource("SpriteFrames_lj8jo")
-animation = &"mega jump"
+animation = &"walk"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968735327]
 position = Vector2(0, 2)
