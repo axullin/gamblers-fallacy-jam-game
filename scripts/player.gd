@@ -14,8 +14,8 @@ var dash := false
 var dash_cooldown = false
 #vary od funkcji dash
 
-var SPEED = 300.0 #po zmianie prędkości zmień linijki nr. 47,50,53 
-const JUMP_VELOCITY = -400
+var SPEED = 200.0 #po zmianie prędkości zmień linijki nr. 47,50,53 
+const JUMP_VELOCITY = -250
 
 
 func _physics_process(delta: float) -> void:
@@ -49,13 +49,13 @@ func _physics_process(delta: float) -> void:
 		velocity.y = 0
 
 	if dash_cooldown: # prędkość postaci po dashu
-		SPEED = 150 # podziel razy dwa 
+		SPEED = 100 # podziel razy dwa 
 
 	if not dash_cooldown:# powrót do normalnej prędkośći
-		SPEED = 300 # daj tą samą 
+		SPEED = 200 # daj tą samą 
 
 	if not dash_time.is_stopped(): # prędkość dashu
-		SPEED = 900 # daj razy trzy 
+		SPEED = 800 # daj razy trzy 
 
 
 	# Wyswietlenie prendkosci

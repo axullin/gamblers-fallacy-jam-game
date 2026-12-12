@@ -15,7 +15,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_smehm")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"dash animation",
 "speed": 5.0
 }, {
@@ -31,7 +31,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_dqkch")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"idle",
 "speed": 5.0
 }, {
@@ -71,6 +71,7 @@ sprite_frames = SubResource("SpriteFrames_lj8jo")
 animation = &"dash animation"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968735327]
+position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_nce5y")
 
 [node name="DashTime" type="Timer" parent="." unique_id=963215236]
