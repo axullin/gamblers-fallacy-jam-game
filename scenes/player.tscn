@@ -16,7 +16,7 @@ animations = [{
 "texture": ExtResource("2_smehm")
 }],
 "loop": 0,
-"name": &"dash animation",
+"name": &"dash",
 "speed": 5.0
 }, {
 "frames": [{
@@ -54,11 +54,11 @@ animations = [{
 "texture": ExtResource("3_tuyoq")
 }],
 "loop": 0,
-"name": &"mega jump",
+"name": &"mega-jump",
 "speed": 4.0
 }, {
 "frames": [{
-"duration": 5.0,
+"duration": 1.0,
 "texture": ExtResource("2_dqkch")
 }, {
 "duration": 1.0,
@@ -69,27 +69,29 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk",
-"speed": 5.0
+"speed": 8.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nce5y"]
+size = Vector2(21, 18)
 
-[node name="Player" type="CharacterBody2D" unique_id=1687729706 groups=["pleyer"]]
+[node name="Player" type="CharacterBody2D" unique_id=1687729706 groups=["player"]]
 script = ExtResource("1_3vyb7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1331760684]
+texture_filter = 1
+position = Vector2(1, 0)
 sprite_frames = SubResource("SpriteFrames_lj8jo")
-animation = &"walk"
+animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1968735327]
-position = Vector2(0, 2)
+position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_nce5y")
 
 [node name="DashTime" type="Timer" parent="." unique_id=963215236]
 wait_time = 0.25
 
 [node name="DashCooldownTime" type="Timer" parent="." unique_id=691122507]
-wait_time = 2.0
 
 [connection signal="timeout" from="DashTime" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="DashCooldownTime" to="." method="_on_dash_cooldown_time_timeout"]
