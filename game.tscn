@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://c1ao5jkem1ywq"]
+[gd_scene format=3 uid="uid://cypcerl0bfmio"]
 
 [ext_resource type="Script" uid="uid://dxjyi4wbrnvw7" path="res://scripts/game.gd" id="1_gee14"]
 [ext_resource type="Texture2D" uid="uid://hp7iyy20sinw" path="res://assets/meble/tile_map1.png" id="1_u5sy4"]

@@ -23,7 +23,7 @@ var dash_speed: float = 800.0
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 # Do cooldownow (:= wybiera typ vara za ciebie (bool, str, int, float))
-var is_dashing := false	
+var is_dashing := false
 var dash_on_cooldown := false
 var mega_jump_on_cooldown := false
 # w ktora strone dashujesz i jestes zwrocony
@@ -31,7 +31,6 @@ var dash_direction := 1.0
 var facing_direction := -1.0
 # Dlugosc buffera
 var jump_buffer_remaining := 0.0
-
 
 func _physics_process(delta: float) -> void:
 	# Tutaj wszystkie opcje dajemy żeby dzialaly kazda klatke
@@ -46,10 +45,6 @@ func _physics_process(delta: float) -> void:
 	# Jeśli nie ma cooldownu i wcisnales to dashujesz
 	if Input.is_action_just_pressed("dash") and not dash_on_cooldown:
 		_start_dash()
-	# Jesli nie ma cooldownu i jestesmy na podlodze i wcisnelismy to mega jump
-	if Input.is_action_just_pressed("mega-jump") and not mega_jump_on_cooldown and is_on_floor():
-		velocity.y = mega_jump_velocity
-		_start_mega_jump_cooldown()
 
 func _handle_movement(delta: float) -> void:
 
@@ -78,8 +73,6 @@ func _handle_movement(delta: float) -> void:
 	# Grawitacja
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-
-
 
 func _start_dash() -> void:
 	# Sprawdzic w ktora strone jestesmy obroceni

@@ -96,4 +96,4 @@ position_smoothing_speed = 7.0
 
 [connection signal="timeout" from="DashTime" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="DashCooldownTime" to="." method="_on_dash_cooldown_time_timeout"]
-[connection signal="timeout" from="MegaJumpCooldownTime" to="." method="_on_dash_cooldown_time_timeout"]
+[connection signal="timeout" from="MegaJumpCooldownTime" to="." method="_on_mega_jump_cooldown_time_timeout"]
