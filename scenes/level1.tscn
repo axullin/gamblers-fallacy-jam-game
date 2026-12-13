@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://rxudq48jfggp" path="res://scenes/level_exit.tscn" id="9_jvkml"]
 [ext_resource type="PackedScene" uid="uid://btfbdjeb02p37" path="res://scenes/player.tscn" id="10_3w4mx"]
 [ext_resource type="FontFile" uid="uid://biqydkko86wyj" path="res://assets/fonts/PressStart2P-Regular.ttf" id="11_u068y"]
+[ext_resource type="PackedScene" uid="uid://c4j71ix2oymsf" path="res://scenes/kill_zone.tscn" id="13_f31uk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kvuet"]
 texture = ExtResource("2_2ku1j")
@@ -81,7 +82,7 @@ tile_map_data = PackedByteArray("AAC1/wAABAAAAAAAAAC1/wEABAAAAAAAAAC1/wIABAAAAAA
 tile_set = SubResource("TileSet_q1ov0")
 
 [node name="Coin1" parent="." unique_id=1282142425 instance=ExtResource("8_mvsps")]
-position = Vector2(-2129, 76)
+position = Vector2(-2128, 79)
 
 [node name="Coin2" parent="." unique_id=1322416478 instance=ExtResource("8_mvsps")]
 position = Vector2(-1810, 142)
@@ -94,6 +95,13 @@ position = Vector2(2339, 144)
 
 [node name="Player" parent="." unique_id=1687729706 instance=ExtResource("10_3w4mx")]
 position = Vector2(-2334, 147)
+
+[node name="Camera2D2" type="Camera2D" parent="Player" unique_id=590328057]
+zoom = Vector2(1.9, 1.9)
+limit_left = -2400
+limit_top = 0
+limit_right = 2400
+limit_bottom = 192
 
 [node name="LevelTimer" type="Timer" parent="." unique_id=1001763626]
 wait_time = 60.0
@@ -117,5 +125,8 @@ offset_bottom = 35.0
 label_settings = SubResource("LabelSettings_0tnpc")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="KillZone" parent="." unique_id=581719490 instance=ExtResource("13_f31uk")]
+position = Vector2(-1742, 204)
 
 [connection signal="timeout" from="LevelTimer" to="." method="_on_timer_timeout"]
