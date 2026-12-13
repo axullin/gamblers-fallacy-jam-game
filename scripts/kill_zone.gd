@@ -5,11 +5,11 @@ extends Area2D
 func _on_body_entered(body: Node2D) -> void:
 	if not body.is_in_group("player") or not death_timer.is_stopped():
 		return
-	get_tree().root.set_meta("global_coins", 0)
 
 	set_deferred("monitoring", false)
 	death_timer.start()
 
 
 func _on_time_dead_timeout() -> void:
-	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
+	get_tree().root.set_meta("game_over_reason", "You fell!")
+	get_tree().change_scene_to_file("res://scenes/game_over.tscn")

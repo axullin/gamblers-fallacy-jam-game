@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://b1f84jfrypxm8"]
 
+[ext_resource type="Script" path="res://scripts/game_over.gd" id="1_script"]
 [ext_resource type="Texture2D" uid="uid://hp7iyy20sinw" path="res://assets/meble/tile_map1.png" id="2_8bugq"]
 [ext_resource type="FontFile" uid="uid://biqydkko86wyj" path="res://assets/fonts/PressStart2P-Regular.ttf" id="3_wawo4"]
 [ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="4_56v3a"]
@@ -23,21 +24,42 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_script")
 
 [node name="Backdrop" type="Sprite2D" parent="." unique_id=1908306338]
 position = Vector2(320, 180)
 scale = Vector2(20, 11.25)
 texture = ExtResource("2_8bugq")
 
+[node name="Panel" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 25.0
+offset_right = 500.0
+offset_bottom = 145.0
+color = Color(0, 0, 0, 0.6862745)
+
 [node name="TitleLabel" type="Label" parent="." unique_id=640929601]
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_top = 40.0
-offset_bottom = 70.0
+offset_top = 35.0
+offset_bottom = 65.0
 grow_horizontal = 2
 text = "Game Over!"
 label_settings = SubResource("LabelSettings_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReasonLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 72.0
+offset_bottom = 88.0
+grow_horizontal = 2
+text = "You ran out of time!"
+label_settings = SubResource("LabelSettings_time")
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -45,10 +67,22 @@ vertical_alignment = 1
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
-offset_top = 85.0
-offset_bottom = 105.0
+offset_top = 95.0
+offset_bottom = 111.0
 grow_horizontal = 2
 text = "Time: 00:00.00"
+label_settings = SubResource("LabelSettings_time")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChipsLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 118.0
+offset_bottom = 134.0
+grow_horizontal = 2
+text = "Chips: 0/9"
 label_settings = SubResource("LabelSettings_time")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -56,9 +90,9 @@ vertical_alignment = 1
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1639699572]
 layout_mode = 0
 offset_left = 221.0
-offset_top = 130.0
+offset_top = 155.0
 offset_right = 439.0
-offset_bottom = 300.0
+offset_bottom = 325.0
 alignment = 1
 
 [node name="PlayAgain" parent="VBoxContainer" unique_id=2094708542 instance=ExtResource("4_56v3a")]

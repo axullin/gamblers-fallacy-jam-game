@@ -31,6 +31,14 @@ position = Vector2(320, 180)
 scale = Vector2(20, 11.25)
 texture = ExtResource("3_bg")
 
+[node name="Panel" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 30.0
+offset_right = 500.0
+offset_bottom = 115.0
+color = Color(0, 0, 0, 0.6862745)
+
 [node name="TitleLabel" type="Label" parent="." unique_id=640929601]
 layout_mode = 1
 anchors_preset = 10

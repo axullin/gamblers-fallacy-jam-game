@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dvd6xeumfafji"]
+
+[ext_resource type="AudioStream" uid="uid://dmnfi3gioqge" path="res://assets/defenestracja.mp3" id="1_05ggv"]
+
+[node name="Music" type="AudioStreamPlayer" unique_id=1261574619]
+stream = ExtResource("1_05ggv")
+autoplay = true
+process_mode = 3

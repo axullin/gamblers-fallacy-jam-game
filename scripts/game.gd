@@ -1,6 +1,6 @@
 extends Node2D
 # Musimy zmienic ten skrypt zeby dzialal na wiencej leveli
-const CHIPS_TO_WIN := 9
+const CHIPS_TO_WIN := 11
 
 @onready var level_timer: Timer = $LevelTimer
 @onready var timer_label: Label = $CanvasLayer/LevelTimerDisplay
@@ -28,6 +28,7 @@ func _process(_delta: float) -> void:
 
 
 func _on_timer_timeout() -> void:
+	get_tree().root.set_meta("game_over_reason", "You ran out of time!")
 	get_tree().change_scene_to_file("res://scenes/game_over.tscn")
 
 
