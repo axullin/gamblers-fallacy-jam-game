@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bwrxmulsxmktw"]
+
+[ext_resource type="Script" uid="uid://66wohuumh1xl" path="res://scripts/tutorial.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="2_button"]
+[ext_resource type="Texture2D" uid="uid://hp7iyy20sinw" path="res://assets/meble/tile_map1.png" id="3_bg"]
+[ext_resource type="FontFile" uid="uid://biqydkko86wyj" path="res://assets/fonts/PressStart2P-Regular.ttf" id="4_font"]
+[ext_resource type="Texture2D" uid="uid://bkh57hapmincv" path="res://assets/menu_buttons/UI_Main-Pause_menu_normal_play_button.png" id="5_play"]
+[ext_resource type="Texture2D" uid="uid://cqr8pf77hryo4" path="res://assets/menu_buttons/UI_Main-Pause_menu_hover_play_button.png" id="6_play_hover"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font = ExtResource("4_font")
+
+[sub_resource type="LabelSettings" id="LabelSettings_body"]
+line_spacing = 6.0
+font = ExtResource("4_font")
+font_size = 8
+
+[node name="Tutorial" type="Control" unique_id=1316617521]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="Sprite2D" parent="." unique_id=1005544022]
+position = Vector2(320, 180)
+scale = Vector2(20, 11.25)
+texture = ExtResource("3_bg")
+
+[node name="Panel" type="ColorRect" parent="." unique_id=1247688418]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 15.0
+offset_right = 500.0
+offset_bottom = 265.0
+color = Color(0, 0, 0, 0.6862745)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=397482730]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 25.0
+offset_bottom = 45.0
+grow_horizontal = 2
+text = "Tutorial
+"
+label_settings = SubResource("LabelSettings_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ControlsLabel" type="Label" parent="." unique_id=202391256]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 60.0
+offset_bottom = 180.0
+grow_horizontal = 2
+text = "A/D or Arrows - Move
+Space/W/Up - Jump
+Q - Mega jump
+E or Shift - Dash
+(dash and mega jump share a cooldown)"
+label_settings = SubResource("LabelSettings_body")
+horizontal_alignment = 1
+
+[node name="GoalLabel" type="Label" parent="." unique_id=1782272040]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 195.0
+offset_bottom = 255.0
+grow_horizontal = 2
+label_settings = SubResource("LabelSettings_body")
+horizontal_alignment = 1
+
+[node name="Continue" parent="." unique_id=2104328703 instance=ExtResource("2_button")]
+layout_mode = 0
+offset_left = 221.0
+offset_top = 280.0
+offset_right = 439.0
+offset_bottom = 340.0
+target_scene_path = "uid://c1ao5jkem1ywq"
+starts_new_run = true
+normal_texture = ExtResource("5_play")
+hover_texture = ExtResource("6_play_hover")
+pressed_texture = ExtResource("6_play_hover")
