@@ -1,6 +1,12 @@
 [gd_scene format=3 uid="uid://c5lv45yahduj2"]
 
 [ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://bkh57hapmincv" path="res://graphics/menu_buttons/UI_Main-Pause_menu_normal_play_button.png" id="2_oa1go"]
+[ext_resource type="Texture2D" uid="uid://cqr8pf77hryo4" path="res://graphics/menu_buttons/UI_Main-Pause_menu_hover_play_button.png" id="3_wu84c"]
+[ext_resource type="Texture2D" uid="uid://befim5s4i0h5v" path="res://graphics/menu_buttons/UI_Main-Pause_menu_normal_settings_button.png" id="4_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://m6nrqbgxm5nr" path="res://graphics/menu_buttons/UI_Main-Pause_menu_hover_settings_button.png" id="5_jk1qb"]
+[ext_resource type="Texture2D" uid="uid://cutin41uxjtkv" path="res://graphics/menu_buttons/UI_Main-Pause_menu_normal_exit_button.png" id="6_5dd4i"]
+[ext_resource type="Texture2D" uid="uid://bg3d1i5qmyyxj" path="res://graphics/menu_buttons/UI_Main-Pause_menu_hover_exit_button.png" id="7_lgwnu"]
 
 [node name="MainMenu" type="Control" unique_id=1297258069]
 layout_mode = 3
@@ -13,23 +19,32 @@ grow_vertical = 2
 [node name="Play" parent="." unique_id=349767793 instance=ExtResource("1_ekxnf")]
 layout_mode = 0
 offset_left = 266.0
-offset_top = 95.0
+offset_top = 125.0
 offset_right = 823.0
-offset_bottom = 273.0
+offset_bottom = 242.0
 target_scene_path = "res://scenes/game.tscn"
+normal_texture = ExtResource("2_oa1go")
+hover_texture = ExtResource("3_wu84c")
+pressed_texture = ExtResource("3_wu84c")
 
 [node name="Settings" parent="." unique_id=1438411624 instance=ExtResource("1_ekxnf")]
 layout_mode = 0
 offset_left = 296.0
-offset_top = 322.0
+offset_top = 278.0
 offset_right = 795.0
-offset_bottom = 379.0
+offset_bottom = 383.0
 target_scene_path = "res://scenes/settings.tscn"
+normal_texture = ExtResource("4_tbmy8")
+hover_texture = ExtResource("5_jk1qb")
+pressed_texture = ExtResource("5_jk1qb")
 
 [node name="LeaveGame" parent="." unique_id=1296164509 instance=ExtResource("1_ekxnf")]
 layout_mode = 0
 offset_left = 296.0
-offset_top = 422.0
+offset_top = 403.0
 offset_right = 795.0
-offset_bottom = 478.0
+offset_bottom = 508.0
 quit_game = true
+normal_texture = ExtResource("6_5dd4i")
+hover_texture = ExtResource("7_lgwnu")
+pressed_texture = ExtResource("7_lgwnu")

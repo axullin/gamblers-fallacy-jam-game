@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3dhgjvmih5jr"
-path="res://.godot/imported/stand.png-0620622f288f1dbb487c6167272dd75d.ctex"
+uid="uid://cfcuhu4e3t2sb"
+path="res://.godot/imported/chest_2_open.png-34404636dd6b73c0b0d00fad07864297.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/animation/stand.png"
-dest_files=["res://.godot/imported/stand.png-0620622f288f1dbb487c6167272dd75d.ctex"]
+source_file="res://graphics/chest_2_open.png"
+dest_files=["res://.godot/imported/chest_2_open.png-34404636dd6b73c0b0d00fad07864297.ctex"]
 
 [params]
 

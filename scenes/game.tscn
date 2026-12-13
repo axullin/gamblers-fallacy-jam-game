@@ -59,6 +59,9 @@ sources/3 = SubResource("TileSetAtlasSource_ca42v")
 sources/4 = SubResource("TileSetAtlasSource_rysoc")
 sources/5 = SubResource("TileSetAtlasSource_ssvqc")
 
+[sub_resource type="LabelSettings" id="LabelSettings_0tnpc"]
+font_size = 32
+
 [node name="Game" type="Node2D" unique_id=1712871571]
 script = ExtResource("1_gee14")
 
@@ -79,16 +82,17 @@ limit_top = 50
 limit_right = 2400
 limit_bottom = 240
 
-[node name="SpeedLabel" type="Label" parent="Player/Camera2D" unique_id=2019373540]
-offset_left = -105.0
-offset_top = -67.0
-offset_right = -65.0
-offset_bottom = -44.0
-
-[node name="Timer" type="Timer" parent="." unique_id=1001763626]
-wait_time = 60.0
-
 [node name="KillZone" parent="." unique_id=581719490 instance=ExtResource("9_0tnpc")]
 position = Vector2(-2336, 90)
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[node name="LevelTimer" type="Timer" parent="." unique_id=1001763626]
+wait_time = 60.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1291292561]
+
+[node name="LevelTimerDisplay" type="Label" parent="CanvasLayer" unique_id=271223430]
+offset_right = 40.0
+offset_bottom = 23.0
+label_settings = SubResource("LabelSettings_0tnpc")
+
+[connection signal="timeout" from="LevelTimer" to="." method="_on_timer_timeout"]

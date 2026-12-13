@@ -1,8 +1,15 @@
-extends PanelContainer
+extends TextureButton
 
 @export_file("*.tscn") var target_scene_path := ""
 @export var quit_game := false
+@export var normal_texture: Texture2D
+@export var hover_texture: Texture2D
+@export var pressed_texture: Texture2D
 
+func _ready() -> void:
+	texture_normal = normal_texture
+	texture_hover = hover_texture
+	texture_pressed = pressed_texture
 
 func _on_button_pressed() -> void:
 	if quit_game:

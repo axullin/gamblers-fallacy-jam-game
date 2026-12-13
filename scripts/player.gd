@@ -14,7 +14,6 @@ extends CharacterBody2D
 @onready var dash_timer: Timer = $DashTime
 @onready var ability_cooldown_timer: Timer = $DashCooldownTime
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
-@onready var speed_label: Label = get_node_or_null("Camera2D/SpeedLabel") as Label
 
 var is_dashing := false
 var ability_on_cooldown := false
@@ -27,7 +26,7 @@ func _physics_process(delta: float) -> void:
 	_handle_ability_input()
 	_handle_movement(delta)
 	move_and_slide()
-	_update_presentation()
+	_update_animation()
 
 
 func _handle_ability_input() -> void:
@@ -79,10 +78,7 @@ func _start_ability_cooldown() -> void:
 	ability_cooldown_timer.start()
 
 
-func _update_presentation() -> void:
-	if speed_label:
-		speed_label.text = "Speed X: %d" % roundi(velocity.x)
-
+func _update_animation() -> void:
 	animated_sprite.flip_h = facing_direction > 0.0
 	var target_animation: StringName
 	if is_dashing:

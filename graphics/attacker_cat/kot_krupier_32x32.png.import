@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://do51t7rtn1xxj"
-path="res://.godot/imported/step2.png-a9cadbeae95d404ba35910824db334b5.ctex"
+uid="uid://b0fwrne5u7say"
+path="res://.godot/imported/kot_krupier_32x32.png-08502dfb7619e67dccac654519ea7707.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/animation/step2.png"
-dest_files=["res://.godot/imported/step2.png-a9cadbeae95d404ba35910824db334b5.ctex"]
+source_file="res://graphics/attacker_cat/kot_krupier_32x32.png"
+dest_files=["res://.godot/imported/kot_krupier_32x32.png-08502dfb7619e67dccac654519ea7707.ctex"]
 
 [params]
 

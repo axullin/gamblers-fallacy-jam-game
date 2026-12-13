@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cblbw3t6jyl14"
-path="res://.godot/imported/jump2.png-dd908e061be41a13d6281dd7dd2dc501.ctex"
+uid="uid://cy55iefc80x5d"
+path="res://.godot/imported/kot_lapie_v2_02_zamach_32x32.png-379980380730f96d5ab3c5eccd48479c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/animation/jump2.png"
-dest_files=["res://.godot/imported/jump2.png-dd908e061be41a13d6281dd7dd2dc501.ctex"]
+source_file="res://graphics/attacker_cat/kot_lapie_v2_02_zamach_32x32.png"
+dest_files=["res://.godot/imported/kot_lapie_v2_02_zamach_32x32.png-379980380730f96d5ab3c5eccd48479c.ctex"]
 
 [params]
 

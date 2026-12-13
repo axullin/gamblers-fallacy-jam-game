@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cquw31r2mhfh6"
-path="res://.godot/imported/jump1.png-89e73c79ec94460574ffdec5ce090867.ctex"
+uid="uid://bkh57hapmincv"
+path="res://.godot/imported/UI_Main-Pause_menu_normal_play_button.png-ee4fd5dcd4267c897fc1cd3c8660c853.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/animation/jump1.png"
-dest_files=["res://.godot/imported/jump1.png-89e73c79ec94460574ffdec5ce090867.ctex"]
+source_file="res://graphics/menu_buttons/UI_Main-Pause_menu_normal_play_button.png"
+dest_files=["res://.godot/imported/UI_Main-Pause_menu_normal_play_button.png-ee4fd5dcd4267c897fc1cd3c8660c853.ctex"]
 
 [params]
 

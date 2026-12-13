@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djxxh8s0cys0y"
-path="res://.godot/imported/dash.png-7a7cc60ca705c7533b771fb7411d4c92.ctex"
+uid="uid://cp7m0gstu22x0"
+path="res://.godot/imported/New_Piskel_1.png-ad52646bb84dac81d11182bd2d157f7e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/animation/dash.png"
-dest_files=["res://.godot/imported/dash.png-7a7cc60ca705c7533b771fb7411d4c92.ctex"]
+source_file="res://graphics/New_Piskel_1.png"
+dest_files=["res://.godot/imported/New_Piskel_1.png-ad52646bb84dac81d11182bd2d157f7e.ctex"]
 
 [params]
 

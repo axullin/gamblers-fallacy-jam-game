@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctm4g32joubmn"
-path="res://.godot/imported/jump3.png-8fe3ee329105d6a10ca925d89c06efad.ctex"
+uid="uid://db1qlwy5mut8c"
+path="res://.godot/imported/chest.png-a163251a8158c70539d34c691a82fc06.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://graphics/animation/jump3.png"
-dest_files=["res://.godot/imported/jump3.png-8fe3ee329105d6a10ca925d89c06efad.ctex"]
+source_file="res://graphics/chest.png"
+dest_files=["res://.godot/imported/chest.png-a163251a8158c70539d34c691a82fc06.ctex"]
 
 [params]
 
