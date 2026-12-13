@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://crp2lc7dahx0k" path="res://assets/meble/tile_map4.png" id="5_i8kv5"]
 [ext_resource type="Texture2D" uid="uid://byrpk7exafqqb" path="res://assets/meble/tile_map5.png" id="6_dxn3v"]
 [ext_resource type="Texture2D" uid="uid://0rt4gwbhjy6q" path="res://assets/meble/tile_map6.png" id="7_14jow"]
+[ext_resource type="Texture2D" uid="uid://ct2utvnj28moo" path="res://assets/Sprite-0003.png" id="8_2ku1j"]
 [ext_resource type="PackedScene" uid="uid://cmgg5v56l3c2w" path="res://scenes/coin.tscn" id="8_mvsps"]
 [ext_resource type="PackedScene" uid="uid://rxudq48jfggp" path="res://scenes/level_exit.tscn" id="9_jvkml"]
 [ext_resource type="PackedScene" uid="uid://btfbdjeb02p37" path="res://scenes/player.tscn" id="10_3w4mx"]
@@ -43,6 +44,19 @@ texture = ExtResource("7_14jow")
 0:0/size_in_atlas = Vector2i(2, 2)
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8px16"]
+texture = ExtResource("8_2ku1j")
+texture_region_size = Vector2i(32, 32)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-16, -16, 16, -16, 16, 16, -16, 16)
+2:2/0 = 0
+
 [sub_resource type="TileSet" id="TileSet_q1ov0"]
 tile_size = Vector2i(32, 32)
 physics_layer_0/collision_layer = 1
@@ -52,6 +66,7 @@ sources/2 = SubResource("TileSetAtlasSource_ir15t")
 sources/3 = SubResource("TileSetAtlasSource_ca42v")
 sources/4 = SubResource("TileSetAtlasSource_rysoc")
 sources/5 = SubResource("TileSetAtlasSource_ssvqc")
+sources/6 = SubResource("TileSetAtlasSource_8px16")
 
 [sub_resource type="LabelSettings" id="LabelSettings_0tnpc"]
 font = ExtResource("11_u068y")
@@ -66,13 +81,13 @@ tile_map_data = PackedByteArray("AAC1/wAABAAAAAAAAAC1/wEABAAAAAAAAAC1/wIABAAAAAA
 tile_set = SubResource("TileSet_q1ov0")
 
 [node name="Coin1" parent="." unique_id=1282142425 instance=ExtResource("8_mvsps")]
-position = Vector2(-2273, 153)
+position = Vector2(-2129, 76)
 
 [node name="Coin2" parent="." unique_id=1322416478 instance=ExtResource("8_mvsps")]
-position = Vector2(-2209, 151)
+position = Vector2(-1810, 142)
 
 [node name="Coin3" parent="." unique_id=1811246325 instance=ExtResource("8_mvsps")]
-position = Vector2(-2144, 150)
+position = Vector2(-1936, 76)
 
 [node name="LevelExit" parent="." unique_id=1245666565 instance=ExtResource("9_jvkml")]
 position = Vector2(2339, 144)

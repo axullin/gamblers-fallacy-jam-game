@@ -6,7 +6,7 @@ signal collected(coins_collected: int)
 
 
 func _ready() -> void:
-	$AnimatedSprite2D.play("spin")
+	$AnimatedSprite2D.play("spin-poker")
 
 
 func _on_body_entered(body: Node2D) -> void:

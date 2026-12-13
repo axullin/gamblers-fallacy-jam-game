@@ -5,6 +5,35 @@
 [ext_resource type="Texture2D" uid="uid://b5pbycmw6oc50" path="res://assets/coin_animation/pixel/HUD_Coin_animation_right.png" id="3_right"]
 [ext_resource type="Texture2D" uid="uid://luf2qi438cut" path="res://assets/coin_animation/pixel/HUD_Coin_animation_side.png" id="4_side"]
 [ext_resource type="Texture2D" uid="uid://dybtilrfdy6a8" path="res://assets/coin_animation/pixel/HUD_Coin_animation_left.png" id="5_left"]
+[ext_resource type="Texture2D" uid="uid://dx05gqrlumjym" path="res://assets/Sprite-0005.png" id="6_wnlwo"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnlwo"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jig8b"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xmuha"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfxoj"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jsmju"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0mny"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7cc30"]
+atlas = ExtResource("6_wnlwo")
+region = Rect2(192, 0, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_coin"]
 animations = [{
@@ -24,10 +53,36 @@ animations = [{
 "loop": 1,
 "name": &"spin",
 "speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnlwo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jig8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xmuha")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfxoj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jsmju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0mny")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7cc30")
+}],
+"loop": 1,
+"name": &"spin-poker",
+"speed": 5.0
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_coin"]
-radius = 7.0
+radius = 16.0
 
 [node name="Coin" type="Area2D" unique_id=842533760 groups=["coin_pickups"]]
 collision_layer = 0
@@ -35,9 +90,9 @@ script = ExtResource("1_coin")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1654554267]
 texture_filter = 1
-scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_coin")
-animation = &"spin"
+animation = &"spin-poker"
+frame_progress = 0.40567002
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=206388001]
 shape = SubResource("CircleShape2D_coin")
