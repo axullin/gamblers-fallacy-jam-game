@@ -8,24 +8,23 @@ var ground_acceleration: float = 1200.0
 # Jak szybko sie zatrzymujesz
 var ground_friction: float = 1600.0
 # Jak wysoko skaczesz
-var jump_velocity: float = -250.0
+var jump_velocity: float = -300.0
 # Buffer window 
 var jump_buffer_time: float = 0.12
 # Jak wysoki jest mega jump
 var mega_jump_velocity: float = -400.0
 # Jak szybki jest dash
-var dash_speed: float = 800.0
+var dash_speed: float = 400.0
 
 # Importowanie innych node'ow
 @onready var dash_timer: Timer = $DashTime
-@onready var dash_cooldown_timer: Timer = $DashCooldownTime
-@onready var mega_jump_cooldown_timer: Timer = $MegaJumpCooldownTime
+@onready var ability_cooldown_timer: Timer = $AbilityCooldownTime
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 # Do cooldownow (:= wybiera typ vara za ciebie (bool, str, int, float))
 var is_dashing := false
-var dash_on_cooldown := false
-var mega_jump_on_cooldown := false
+# Jeden wspolny cooldown dla dasha i mega jumpa
+var ability_on_cooldown := false
 # w ktora strone dashujesz i jestes zwrocony
 var dash_direction := 1.0
 var facing_direction := -1.0
@@ -38,13 +37,6 @@ func _physics_process(delta: float) -> void:
 	_handle_movement(delta)
 	move_and_slide()
 	_update_animation()
-	# Sprawdzamy czy gracz dashuje i jak jest to nie robimy dalej funkcji
-	if is_dashing:
-		return
-
-	# Jeśli nie ma cooldownu i wcisnales to dashujesz
-	if Input.is_action_just_pressed("dash") and not dash_on_cooldown:
-		_start_dash()
 
 func _handle_movement(delta: float) -> void:
 
@@ -108,35 +100,26 @@ func _handle_ability_input() -> void:
 		return
 
 	# Jeśli nie ma cooldownu i wcisnales to dashujesz
-	if Input.is_action_just_pressed("dash") and not dash_on_cooldown:
+	if Input.is_action_just_pressed("dash") and not ability_on_cooldown:
 		_start_dash()
 	# Jesli nie ma cooldownu i jestesmy na podlodze i wcisnelismy to mega jump
-	if Input.is_action_just_pressed("mega-jump") and not mega_jump_on_cooldown and is_on_floor():
+	elif Input.is_action_just_pressed("mega-jump") and not ability_on_cooldown and is_on_floor():
 		velocity.y = mega_jump_velocity
-		_start_mega_jump_cooldown()
+		_start_ability_cooldown()
 
-# Cooldowny
-func _start_dash_cooldown() -> void:
-	# Zaczynamy cooldown timer i dajemy ze dash jest na cooldownie
-	dash_on_cooldown = true
-	dash_cooldown_timer.start()
+# Cooldown
+func _start_ability_cooldown() -> void:
+	# Zaczynamy cooldown timer i dajemy ze abilitki sa na cooldownie
+	ability_on_cooldown = true
+	ability_cooldown_timer.start()
 
-func _start_mega_jump_cooldown() -> void:
-	# To samo tylko z mega jumpem
-	mega_jump_on_cooldown = true
-	mega_jump_cooldown_timer.start()
-
-# Koniec cooldownow
+# Koniec cooldownu
 func _on_dash_time_timeout() -> void:
 	dash_timer.stop()
 	is_dashing = false
 	velocity.x = facing_direction * move_speed
-	_start_dash_cooldown()
+	_start_ability_cooldown()
 
-func _on_dash_cooldown_time_timeout() -> void:
-	dash_cooldown_timer.stop()
-	dash_on_cooldown = false
-
-func _on_mega_jump_cooldown_time_timeout() -> void:
-	mega_jump_cooldown_timer.stop()
-	mega_jump_on_cooldown = false
+func _on_ability_cooldown_time_timeout() -> void:
+	ability_cooldown_timer.stop()
+	ability_on_cooldown = false
