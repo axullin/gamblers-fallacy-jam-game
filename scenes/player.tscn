@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://cquw31r2mhfh6" path="res://assets/player_animation/jump1.png" id="4_fjrip"]
 [ext_resource type="Texture2D" uid="uid://ctm4g32joubmn" path="res://assets/player_animation/jump3.png" id="4_smehm"]
 [ext_resource type="Texture2D" uid="uid://do51t7rtn1xxj" path="res://assets/player_animation/step2.png" id="4_tuyoq"]
+[ext_resource type="Script" uid="uid://dsmtm6dvqij8d" path="res://scenes/progress_bar.gd" id="9_y4r1p"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lj8jo"]
 animations = [{
@@ -64,6 +65,9 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nce5y"]
 size = Vector2(21, 18)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fill"]
+bg_color = Color(0.8973491, 0.93148744, 1, 1)
+
 [node name="Player" type="CharacterBody2D" unique_id=1687729706 groups=["player"]]
 script = ExtResource("1_3vyb7")
 
@@ -78,9 +82,19 @@ position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_nce5y")
 
 [node name="DashTime" type="Timer" parent="." unique_id=963215236]
-wait_time = 0.25
+wait_time = 0.2
 
 [node name="AbilityCooldownTime" type="Timer" parent="." unique_id=691122507]
+wait_time = 1.5
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=222118777]
+offset_left = -14.0
+offset_top = -19.0
+offset_right = 15.0
+offset_bottom = -15.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_fill")
+show_percentage = false
+script = ExtResource("9_y4r1p")
 
 [connection signal="timeout" from="DashTime" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="AbilityCooldownTime" to="." method="_on_ability_cooldown_time_timeout"]

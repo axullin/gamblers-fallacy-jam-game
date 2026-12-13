@@ -74,6 +74,7 @@ func _start_dash() -> void:
 	dash_direction = signf(input_direction) if input_direction != 0.0 else facing_direction
 	is_dashing = true
 	dash_timer.start()
+	_start_ability_cooldown()
 
 func _update_animation() -> void:
 	# Obracamy się gdzie patrzymy (jeśli facing_direction jest nieprawdziwe to daje -1 a jak jest prawdziwe to 1)
@@ -118,7 +119,6 @@ func _on_dash_time_timeout() -> void:
 	dash_timer.stop()
 	is_dashing = false
 	velocity.x = facing_direction * move_speed
-	_start_ability_cooldown()
 
 func _on_ability_cooldown_time_timeout() -> void:
 	ability_cooldown_timer.stop()
