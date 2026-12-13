@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://cquw31r2mhfh6" path="res://assets/player_animation/jump1.png" id="4_fjrip"]
 [ext_resource type="Texture2D" uid="uid://ctm4g32joubmn" path="res://assets/player_animation/jump3.png" id="4_smehm"]
 [ext_resource type="Texture2D" uid="uid://do51t7rtn1xxj" path="res://assets/player_animation/step2.png" id="4_tuyoq"]
-[ext_resource type="Script" uid="uid://dsmtm6dvqij8d" path="res://scenes/progress_bar.gd" id="9_y4r1p"]
+[ext_resource type="Script" uid="uid://dsmtm6dvqij8d" path="res://scripts/progress_bar.gd" id="9_y4r1p"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_lj8jo"]
 animations = [{
