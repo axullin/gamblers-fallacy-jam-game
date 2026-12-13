@@ -18,16 +18,16 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1133188444]
-position = Vector2(576, 324)
-scale = Vector2(36, 20.25)
+position = Vector2(320, 180)
+scale = Vector2(20, 11.25)
 texture = ExtResource("1_tbmy8")
 
 [node name="Play" parent="." unique_id=349767793 instance=ExtResource("1_ekxnf")]
 layout_mode = 0
-offset_left = 266.0
-offset_top = 125.0
-offset_right = 823.0
-offset_bottom = 242.0
+offset_left = 180.0
+offset_top = 55.0
+offset_right = 460.0
+offset_bottom = 114.0
 target_scene_path = "res://scenes/game.tscn"
 normal_texture = ExtResource("2_oa1go")
 hover_texture = ExtResource("3_wu84c")
@@ -35,10 +35,10 @@ pressed_texture = ExtResource("3_wu84c")
 
 [node name="Settings" parent="." unique_id=1438411624 instance=ExtResource("1_ekxnf")]
 layout_mode = 0
-offset_left = 296.0
-offset_top = 278.0
-offset_right = 795.0
-offset_bottom = 383.0
+offset_left = 195.0
+offset_top = 145.0
+offset_right = 445.0
+offset_bottom = 197.0
 target_scene_path = "res://scenes/settings.tscn"
 normal_texture = ExtResource("4_tbmy8")
 hover_texture = ExtResource("5_jk1qb")
@@ -46,10 +46,10 @@ pressed_texture = ExtResource("5_jk1qb")
 
 [node name="LeaveGame" parent="." unique_id=1296164509 instance=ExtResource("1_ekxnf")]
 layout_mode = 0
-offset_left = 296.0
-offset_top = 403.0
-offset_right = 795.0
-offset_bottom = 508.0
+offset_left = 195.0
+offset_top = 220.0
+offset_right = 445.0
+offset_bottom = 272.0
 quit_game = true
 normal_texture = ExtResource("6_5dd4i")
 hover_texture = ExtResource("7_lgwnu")

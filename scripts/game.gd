@@ -1,12 +1,21 @@
 extends Node2D
-
+# Musimy zmienic ten skrypt zeby dzialal na wiencej leveli
 @onready var level_timer: Timer = $LevelTimer
 @onready var timer_label: Label = $CanvasLayer/LevelTimerDisplay
+@onready var coin_count_label: Label = $CanvasLayer/CoinCountDisplay
+
+var coins_collected := 0
+var level_completed := false
 
 
 func _ready() -> void:
-	level_timer.timeout.connect(_on_timer_timeout)
 	level_timer.start()
+	for coin in get_tree().get_nodes_in_group("coin_pickups"):
+		coin.connect("collected", _on_coin_collected)
+	for level_exit in get_tree().get_nodes_in_group("level_exits"):
+		level_exit.connect("level_exit", _on_level_exit_reached)
+	coins_collected = get_tree().root.get_meta("global_coins", 0)
+	_update_coin_count()
 
 
 func _process(_delta: float) -> void:
@@ -16,3 +25,22 @@ func _process(_delta: float) -> void:
 
 func _on_timer_timeout() -> void:
 	get_tree().change_scene_to_file("res://scenes/game_over.tscn")
+
+
+func _on_coin_collected(value: int) -> void:
+	coins_collected = get_tree().root.get_meta("global_coins", 0) + value
+	get_tree().root.set_meta("global_coins", coins_collected)
+	_update_coin_count()
+
+
+func _update_coin_count() -> void:
+	coin_count_label.text = "Coins: %d" % coins_collected
+
+
+func _on_level_exit_reached() -> void:
+	if level_completed:
+		return
+
+	level_completed = true
+	level_timer.stop()
+	get_tree().change_scene_to_file("res://scenes/shop.tscn")

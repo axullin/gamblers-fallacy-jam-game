@@ -1,5 +1,6 @@
 extends CharacterBody2D
-
+# Ogl nie robilem komentarzy jak pisałem kod więc mam nadzieję że to zrozumiecie
+# Wierze w was
 @export_category("Movement")
 @export var move_speed: float = 200.0
 @export var ground_acceleration: float = 1200.0

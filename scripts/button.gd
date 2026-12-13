@@ -2,6 +2,7 @@ extends TextureButton
 
 @export_file("*.tscn") var target_scene_path := ""
 @export var quit_game := false
+@export var starts_new_run := false
 @export var normal_texture: Texture2D
 @export var hover_texture: Texture2D
 @export var pressed_texture: Texture2D
@@ -12,6 +13,9 @@ func _ready() -> void:
 	texture_pressed = pressed_texture
 
 func _on_button_pressed() -> void:
+	if starts_new_run:
+		get_tree().root.set_meta("global_coins", 0)
+
 	if quit_game:
 		get_tree().quit()
 		return

@@ -12,16 +12,16 @@ grow_vertical = 2
 
 [node name="ExitGameOver" parent="." unique_id=349767793 instance=ExtResource("1_wqhvx")]
 layout_mode = 0
-offset_left = 279.0
-offset_top = 268.0
-offset_right = 319.0
-offset_bottom = 308.0
+offset_left = 205.0
+offset_top = 160.0
+offset_right = 245.0
+offset_bottom = 200.0
 target_scene_path = "res://scenes/main_menu.tscn"
 
 [node name="PlayAgain" parent="." unique_id=1445876362 instance=ExtResource("1_wqhvx")]
 layout_mode = 0
-offset_left = 504.0
-offset_top = 329.0
-offset_right = 544.0
-offset_bottom = 369.0
+offset_left = 395.0
+offset_top = 160.0
+offset_right = 435.0
+offset_bottom = 200.0
 target_scene_path = "res://scenes/game.tscn"

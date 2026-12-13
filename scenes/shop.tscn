@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://d7shi4nv4x31"]
+
+[ext_resource type="Script" uid="uid://c7fhp8se2e2hs" path="res://scripts/shop.gd" id="1_shop"]
+[ext_resource type="PackedScene" uid="uid://btfbdjeb02p37" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="Texture2D" uid="uid://owuk70w7kq3e" path="res://assets/meble/staris.png" id="3_stairs"]
+[ext_resource type="FontFile" uid="uid://biqydkko86wyj" path="res://assets/fonts/PressStart2P-Regular.ttf" id="4_font"]
+
+[sub_resource type="RectangleShape2D" id="FloorShape"]
+size = Vector2(900, 40)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gis3k"]
+font = ExtResource("4_font")
+font_size = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_032fp"]
+font = ExtResource("4_font")
+font_size = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_2fc2m"]
+font = ExtResource("4_font")
+font_size = 10
+
+[node name="Shop" type="Node2D" unique_id=864180506]
+script = ExtResource("1_shop")
+
+[node name="Backdrop" type="Polygon2D" parent="." unique_id=1522086302]
+position = Vector2(-6.9999847, 127.98758)
+scale = Vector2(1.9279999, 2.0199502)
+color = Color(0.055, 0.075, 0.12, 1)
+polygon = PackedVector2Array(-500, -250, 500, -250, 500, 151, -500, 151)
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=2083987230]
+position = Vector2(0, 170)
+
+[node name="FloorShape" type="CollisionShape2D" parent="Floor" unique_id=308670565]
+shape = SubResource("FloorShape")
+
+[node name="FloorVisual" type="Polygon2D" parent="Floor" unique_id=1683495492]
+position = Vector2(64.500015, 0)
+scale = Vector2(1.4877778, 1)
+color = Color(0.14594376, 0.11083693, 0.08381838, 1)
+polygon = PackedVector2Array(-450, -20, 450, -20, 450, 20, -450, 20)
+
+[node name="EntranceStairs" type="Sprite2D" parent="." unique_id=207703003]
+texture_filter = 1
+position = Vector2(-365, 127)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_stairs")
+
+[node name="ExitStairs" type="Sprite2D" parent="." unique_id=947820886]
+texture_filter = 1
+position = Vector2(365, 127)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_stairs")
+
+[node name="Player" parent="." unique_id=231218685 instance=ExtResource("2_player")]
+position = Vector2(-320, 130)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1884391926]
+
+[node name="ShopLabel" type="Label" parent="CanvasLayer" unique_id=1188025259]
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 45.0
+offset_bottom = 15.0
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 12
+text = "Shop"
+label_settings = SubResource("LabelSettings_gis3k")
+
+[node name="CoinCount" type="Label" parent="CanvasLayer" unique_id=752254272]
+offset_left = 5.0
+offset_top = 25.0
+offset_right = 85.0
+offset_bottom = 35.0
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 10
+text = "Coins: 0"
+label_settings = SubResource("LabelSettings_032fp")
+
+[node name="Prompt" type="Label" parent="CanvasLayer" unique_id=236608654]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 319.5
+offset_top = -48.0
+offset_right = -319.5
+offset_bottom = -38.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_font")
+theme_override_font_sizes/font_size = 10
+label_settings = SubResource("LabelSettings_2fc2m")
+horizontal_alignment = 1

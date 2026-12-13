@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://owuk70w7kq3e"
-path="res://.godot/imported/New_Piskel_16.png-0e9922c23d75fe5aff12348ebf39e7c3.ctex"
+uid="uid://bwaso0y1njlvy"
+path="res://.godot/imported/HUD_Coin_animation_left.png-1e2b5689fba22349c21ee6403b281118.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/meble/New_Piskel_16.png"
-dest_files=["res://.godot/imported/New_Piskel_16.png-0e9922c23d75fe5aff12348ebf39e7c3.ctex"]
+source_file="res://assets/coin_animation/HUD_Coin_animation_left.png"
+dest_files=["res://.godot/imported/HUD_Coin_animation_left.png-1e2b5689fba22349c21ee6403b281118.ctex"]
 
 [params]
 

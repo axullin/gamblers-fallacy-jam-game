@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://begv5rrycwsgp"]
 
 [ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="1_r6d6q"]
+[ext_resource type="Texture2D" uid="uid://cutin41uxjtkv" path="res://assets/menu_buttons/UI_Main-Pause_menu_normal_exit_button.png" id="2_6wm04"]
+[ext_resource type="Texture2D" uid="uid://bg3d1i5qmyyxj" path="res://assets/menu_buttons/UI_Main-Pause_menu_hover_exit_button.png" id="3_f4mfi"]
+[ext_resource type="Texture2D" uid="uid://hp7iyy20sinw" path="res://assets/meble/tile_map1.png" id="4_f4mfi"]
+[ext_resource type="Script" uid="uid://da4nwjjurm4yo" path="res://scripts/settings.gd" id="5_settings"]
+[ext_resource type="FontFile" uid="uid://biqydkko86wyj" path="res://assets/fonts/PressStart2P-Regular.ttf" id="6_font"]
 
 [node name="Settings" type="Control" unique_id=350088424]
 layout_mode = 3
@@ -9,11 +14,34 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("5_settings")
+
+[node name="Backdrop" type="Sprite2D" parent="." unique_id=794942935]
+position = Vector2(320, 180)
+scale = Vector2(20, 11.25)
+texture = ExtResource("4_f4mfi")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1055512715]
+color = Color(0.29564324, 0.3407043, 0.5319914, 1)
+polygon = PackedVector2Array(183, 161, 178, 234, 468, 242, 463, 152)
+
+[node name="FullscreenToggle" type="CheckButton" parent="." unique_id=1513160138]
+layout_mode = 0
+offset_left = 190.0
+offset_top = 170.0
+offset_right = 450.0
+offset_bottom = 220.0
+theme_override_fonts/font = ExtResource("6_font")
+theme_override_font_sizes/font_size = 10
+text = "Fullscreen"
 
 [node name="ExitSettings" parent="." unique_id=349767793 instance=ExtResource("1_r6d6q")]
 layout_mode = 0
-offset_left = 574.0
-offset_top = 297.0
-offset_right = 614.0
-offset_bottom = 337.0
+offset_left = 197.0
+offset_top = 258.0
+offset_right = 458.0
+offset_bottom = 314.0
 target_scene_path = "uid://c5lv45yahduj2"
+normal_texture = ExtResource("2_6wm04")
+hover_texture = ExtResource("3_f4mfi")
+pressed_texture = ExtResource("3_f4mfi")

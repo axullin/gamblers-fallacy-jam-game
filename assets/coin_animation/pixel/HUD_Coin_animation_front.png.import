@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbxj45v2y4w8g"
-path="res://.godot/imported/UI_Main-Pause_menu_empty_panel_red.png-5243e6b1b40673f571a424487d32ab8c.ctex"
+uid="uid://crxbm81v2sgi6"
+path="res://.godot/imported/HUD_Coin_animation_front.png-aec4bd15084f29ddb415a04ca1844954.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/UI_Main-Pause_menu_empty_panel_red.png"
-dest_files=["res://.godot/imported/UI_Main-Pause_menu_empty_panel_red.png-5243e6b1b40673f571a424487d32ab8c.ctex"]
+source_file="res://assets/coin_animation/pixel/HUD_Coin_animation_front.png"
+dest_files=["res://.godot/imported/HUD_Coin_animation_front.png-aec4bd15084f29ddb415a04ca1844954.ctex"]
 
 [params]
 
