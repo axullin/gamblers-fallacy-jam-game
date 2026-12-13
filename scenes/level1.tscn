@@ -129,7 +129,7 @@ position = Vector2(1553, 77)
 position = Vector2(2352, 145)
 
 [node name="LevelExit" parent="." unique_id=1245666565 instance=ExtResource("9_jvkml")]
-position = Vector2(2264, 134)
+position = Vector2(2241, 160)
 
 [node name="Player" parent="." unique_id=1687729706 instance=ExtResource("10_3w4mx")]
 position = Vector2(-2334, 147)

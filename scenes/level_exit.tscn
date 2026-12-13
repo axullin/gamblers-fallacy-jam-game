@@ -1,21 +1,21 @@
 [gd_scene format=3 uid="uid://rxudq48jfggp"]
 
 [ext_resource type="Script" uid="uid://b2hrnj684asqy" path="res://scripts/level_exit.gd" id="1_exit"]
-[ext_resource type="Texture2D" uid="uid://owuk70w7kq3e" path="res://assets/meble/staris.png" id="2_stairs"]
+[ext_resource type="Texture2D" uid="uid://cna54eyadl01c" path="res://assets/starisg.png" id="2_3xln6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_exit"]
-size = Vector2(48, 52)
+size = Vector2(59, 32)
 
 [node name="LevelExit" type="Area2D" unique_id=2051132723 groups=["level_exits"]]
 collision_layer = 0
 script = ExtResource("1_exit")
 
-[node name="Stairs" type="Sprite2D" parent="." unique_id=94100856]
-texture_filter = 1
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("2_stairs")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1277290916]
+position = Vector2(5.5, -16)
 shape = SubResource("RectangleShape2D_exit")
+
+[node name="Starisg" type="Sprite2D" parent="." unique_id=958922673]
+position = Vector2(24, 16)
+texture = ExtResource("2_3xln6")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
