@@ -96,16 +96,40 @@ tile_map_data = PackedByteArray("AAC1/wAABgAAAAEAAAC1/wEABgAAAAIAAAC1/wIABgAAAAI
 tile_set = SubResource("TileSet_q1ov0")
 
 [node name="Coin1" parent="." unique_id=1282142425 instance=ExtResource("8_mvsps")]
-position = Vector2(-2128, 79)
+position = Vector2(-1937, 146)
+
+[node name="Coin4" parent="." unique_id=842533760 instance=ExtResource("8_mvsps")]
+position = Vector2(-1104, 143)
 
 [node name="Coin2" parent="." unique_id=1322416478 instance=ExtResource("8_mvsps")]
-position = Vector2(-1810, 142)
+position = Vector2(-720, 177)
+
+[node name="Coin5" parent="." unique_id=1460278231 instance=ExtResource("8_mvsps")]
+position = Vector2(-465, 142)
+
+[node name="Coin6" parent="." unique_id=1252293890 instance=ExtResource("8_mvsps")]
+position = Vector2(-80, 48)
 
 [node name="Coin3" parent="." unique_id=1811246325 instance=ExtResource("8_mvsps")]
-position = Vector2(-1936, 76)
+position = Vector2(-1487, 78)
+
+[node name="Coin7" parent="." unique_id=1109454632 instance=ExtResource("8_mvsps")]
+position = Vector2(111, 112)
+
+[node name="Coin8" parent="." unique_id=951677424 instance=ExtResource("8_mvsps")]
+position = Vector2(431, 143)
+
+[node name="Coin9" parent="." unique_id=687072782 instance=ExtResource("8_mvsps")]
+position = Vector2(1040, 48)
+
+[node name="Coin10" parent="." unique_id=69620083 instance=ExtResource("8_mvsps")]
+position = Vector2(1553, 77)
+
+[node name="Coin11" parent="." unique_id=236358691 instance=ExtResource("8_mvsps")]
+position = Vector2(2352, 145)
 
 [node name="LevelExit" parent="." unique_id=1245666565 instance=ExtResource("9_jvkml")]
-position = Vector2(2339, 144)
+position = Vector2(2264, 134)
 
 [node name="Player" parent="." unique_id=1687729706 instance=ExtResource("10_3w4mx")]
 position = Vector2(-2334, 147)
@@ -141,6 +165,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="KillZone" parent="." unique_id=581719490 instance=ExtResource("13_f31uk")]
-position = Vector2(-1742, 204)
+position = Vector2(-1738, 197)
 
 [connection signal="timeout" from="LevelTimer" to="." method="_on_timer_timeout"]
