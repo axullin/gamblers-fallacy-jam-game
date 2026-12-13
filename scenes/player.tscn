@@ -82,6 +82,8 @@ wait_time = 0.25
 
 [node name="DashCooldownTime" type="Timer" parent="." unique_id=691122507]
 
+[node name="MegaJumpCooldownTime" type="Timer" parent="." unique_id=1245646780]
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=591940482]
 process_callback = 0
 limit_enabled = false
@@ -94,3 +96,4 @@ position_smoothing_speed = 7.0
 
 [connection signal="timeout" from="DashTime" to="." method="_on_dash_time_timeout"]
 [connection signal="timeout" from="DashCooldownTime" to="." method="_on_dash_cooldown_time_timeout"]
+[connection signal="timeout" from="MegaJumpCooldownTime" to="." method="_on_dash_cooldown_time_timeout"]
