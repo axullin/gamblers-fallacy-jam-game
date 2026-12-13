@@ -15,6 +15,7 @@ func _ready() -> void:
 func _on_button_pressed() -> void:
 	if starts_new_run:
 		get_tree().root.set_meta("global_coins", 0)
+		get_tree().root.set_meta("run_start_msec", Time.get_ticks_msec())
 
 	if quit_game:
 		get_tree().quit()

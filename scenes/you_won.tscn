@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://d1alk7xhkaats"]
+
+[ext_resource type="Script" uid="uid://cw4y4v5543pkr" path="res://scripts/you_won.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://pjph661uud7u" path="res://scenes/button.tscn" id="2_button"]
+[ext_resource type="Texture2D" uid="uid://hp7iyy20sinw" path="res://assets/meble/tile_map1.png" id="3_bg"]
+[ext_resource type="FontFile" uid="uid://biqydkko86wyj" path="res://assets/fonts/PressStart2P-Regular.ttf" id="4_font"]
+[ext_resource type="Texture2D" uid="uid://bkh57hapmincv" path="res://assets/menu_buttons/UI_Main-Pause_menu_normal_play_button.png" id="5_play"]
+[ext_resource type="Texture2D" uid="uid://cqr8pf77hryo4" path="res://assets/menu_buttons/UI_Main-Pause_menu_hover_play_button.png" id="6_play_hover"]
+[ext_resource type="Texture2D" uid="uid://cutin41uxjtkv" path="res://assets/menu_buttons/UI_Main-Pause_menu_normal_exit_button.png" id="7_exit"]
+[ext_resource type="Texture2D" uid="uid://bg3d1i5qmyyxj" path="res://assets/menu_buttons/UI_Main-Pause_menu_hover_exit_button.png" id="8_exit_hover"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font = ExtResource("4_font")
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_time"]
+font = ExtResource("4_font")
+font_size = 12
+
+[node name="YouWon" type="Control" unique_id=1349852810]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="Sprite2D" parent="." unique_id=1908306338]
+position = Vector2(320, 180)
+scale = Vector2(20, 11.25)
+texture = ExtResource("3_bg")
+
+[node name="TitleLabel" type="Label" parent="." unique_id=640929601]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 40.0
+offset_bottom = 70.0
+grow_horizontal = 2
+text = "YOU WON!"
+label_settings = SubResource("LabelSettings_title")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="." unique_id=2138620366]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 85.0
+offset_bottom = 105.0
+grow_horizontal = 2
+text = "Time: 00:00.00"
+label_settings = SubResource("LabelSettings_time")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1639699572]
+layout_mode = 0
+offset_left = 221.0
+offset_top = 130.0
+offset_right = 439.0
+offset_bottom = 300.0
+alignment = 1
+
+[node name="PlayAgain" parent="VBoxContainer" unique_id=2094708542 instance=ExtResource("2_button")]
+layout_mode = 2
+size_flags_vertical = 3
+target_scene_path = "uid://c1ao5jkem1ywq"
+starts_new_run = true
+normal_texture = ExtResource("5_play")
+hover_texture = ExtResource("6_play_hover")
+pressed_texture = ExtResource("6_play_hover")
+
+[node name="MainMenu" parent="VBoxContainer" unique_id=174413431 instance=ExtResource("2_button")]
+layout_mode = 2
+size_flags_vertical = 3
+target_scene_path = "res://scenes/main_menu.tscn"
+normal_texture = ExtResource("7_exit")
+hover_texture = ExtResource("8_exit_hover")
+pressed_texture = ExtResource("8_exit_hover")

@@ -25,3 +25,4 @@ offset_top = 160.0
 offset_right = 435.0
 offset_bottom = 200.0
 target_scene_path = "res://scenes/game.tscn"
+starts_new_run = true
